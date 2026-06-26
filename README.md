@@ -82,7 +82,7 @@ Potential future extensions:
 ## Authors
 
 - Mariia Zakharova 
-- Juliia Tryshyna 
+- Yuliia Tryshyna 
 - Rostyslav Dmytrovski 
 
 Project created as part of academic / engineering studies.
